@@ -26,7 +26,7 @@ I'm passionate about software development and building practical applications, f
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqeX4WVVJE8eKdQBZkQbDqmx6ESYd0QrwydblKjPsUZZdDaqy7Pt9aSdE&s=10)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
@@ -53,12 +53,12 @@ I'm passionate about software development and building practical applications, f
 ## Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-MichelHBFilho-181717?style=for-the-badge&logo=github)](https://github.com/MichelHBFilho)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Your_Name-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/michel-filho-871b082b6)
-[![Email](https://img.shields.io/badge/Email-you@example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:michelhbfilho@gmail.com) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Michel_Filho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michel-filho-871b082b6)
+[![Email](https://img.shields.io/badge/Email-michelhbfilho%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:michelhbfilho@gmail.com)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=MichelHBFilho&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
