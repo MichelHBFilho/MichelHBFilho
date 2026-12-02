@@ -61,6 +61,5 @@ I'm passionate about software development and building practical applications, f
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MichelHBFilho&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MichelHBFilho&layout=compact&hide_border=true&theme=default" alt="Top languages" />
 </p>
