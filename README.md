@@ -55,11 +55,3 @@ I'm passionate about software development and building practical applications, f
 [![GitHub](https://img.shields.io/badge/GitHub-MichelHBFilho-181717?style=for-the-badge&logo=github)](https://github.com/MichelHBFilho)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Michel_Filho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michel-filho-871b082b6)
 [![Email](https://img.shields.io/badge/Email-michelhbfilho%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:michelhbfilho@gmail.com)
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MichelHBFilho&layout=compact&hide_border=true&theme=default" alt="Top languages" />
-</p>
